@@ -1,0 +1,36 @@
+{
+    "model_name": "Group 5 MNIST Classifier",
+    "selected_architecture": "Model 2",
+    "model_file": "mnist_classifier_group5.keras",
+    "tensorflow_version": "2.20.0",
+    "input_shape": [
+        28,
+        28,
+        1
+    ],
+    "accepted_pixel_ranges": [
+        "0-1",
+        "0-255"
+    ],
+    "preprocessing": "Convert to float32 and divide by 255 if the maximum pixel value is greater than 1",
+    "output_classes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+    ],
+    "output_description": "Ten softmax probabilities corresponding to digits 0 through 9",
+    "model_2_validation_accuracy": 0.9951666593551636,
+    "highest_validation_accuracy": 0.9959999918937683,
+    "final_training_accuracy": 0.9977999925613403,
+    "test_accuracy": 0.9955000281333923,
+    "test_loss": 0.012724071741104126,
+    "correct_predictions": 9955,
+    "incorrect_predictions": 45
+}

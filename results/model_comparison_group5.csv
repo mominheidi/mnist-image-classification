@@ -1,0 +1,4 @@
+Model,Total Parameters,Epochs Run,Best Epoch,Validation Accuracy (%)
+Model 1,121930,9,6,98.82500171661377
+Model 2,468778,14,10,99.51666593551636
+Model 3,289066,25,25,99.59999918937683
